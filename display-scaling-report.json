@@ -1,0 +1,862 @@
+{
+  "osProbe": {
+    "electron": "45.1.0",
+    "primaryScaleFactor": 1,
+    "primaryBounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080
+    },
+    "primaryWorkArea": {
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1032
+    },
+    "electronDisplayCount": 1,
+    "win32Metrics": {
+      "smCmonitors": 1,
+      "virtualScreenWidth": 1920,
+      "virtualScreenHeight": 1080,
+      "systemDpi": 96,
+      "inputStructSize": 40
+    }
+  },
+  "scales": [
+    {
+      "scale": 1,
+      "nativeZeroFlags": true,
+      "dpiArgs": [],
+      "savedWindowState": {
+        "x": 24,
+        "y": 24,
+        "width": 960,
+        "height": 640,
+        "maximized": false
+      },
+      "cycles": [
+        {
+          "scale": 1,
+          "cycle": 0,
+          "theme": "snow",
+          "primaryScaleFactor": 1,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1032
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1,
+            "viewDpr": 1,
+            "contentBounds": {
+              "x": 280,
+              "y": 72,
+              "width": 1360,
+              "height": 888
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 1360,
+              "height": 850
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.234375,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.234375,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 1360,
+            "captionClearancePx": 1040.765625,
+            "titlebarBg": "rgb(247, 247, 248)"
+          },
+          "maximizedViewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 1920,
+            "height": 992
+          },
+          "unmaximizedViewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 1360,
+            "height": 850
+          },
+          "zoom125": {
+            "shellDpr": 1,
+            "viewDpr": 1.25,
+            "viewZoomFactor": 1.25
+          }
+        },
+        {
+          "scale": 1,
+          "cycle": 1,
+          "theme": "dark",
+          "primaryScaleFactor": 1,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1032
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1,
+            "viewDpr": 1,
+            "contentBounds": {
+              "x": 24,
+              "y": 24,
+              "width": 960,
+              "height": 640
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 602
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.234375,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.234375,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.765625,
+            "titlebarBg": "rgb(23, 23, 25)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        },
+        {
+          "scale": 1,
+          "cycle": 2,
+          "theme": "snow",
+          "primaryScaleFactor": 1,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1032
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1,
+            "viewDpr": 1,
+            "contentBounds": {
+              "x": 24,
+              "y": 24,
+              "width": 960,
+              "height": 640
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 602
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.234375,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.234375,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.765625,
+            "titlebarBg": "rgb(247, 247, 248)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        },
+        {
+          "scale": 1,
+          "cycle": 3,
+          "theme": "dark",
+          "primaryScaleFactor": 1,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1032
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 960,
+            "height": 640
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1,
+            "viewDpr": 1,
+            "contentBounds": {
+              "x": 24,
+              "y": 24,
+              "width": 960,
+              "height": 640
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 602
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.234375,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.234375,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.765625,
+            "titlebarBg": "rgb(23, 23, 25)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        }
+      ]
+    },
+    {
+      "scale": 1.25,
+      "nativeZeroFlags": false,
+      "dpiArgs": [
+        "--high-dpi-support=1",
+        "--force-device-scale-factor=1.25"
+      ],
+      "savedWindowState": {
+        "x": 24,
+        "y": 24,
+        "width": 962,
+        "height": 641,
+        "maximized": false
+      },
+      "cycles": [
+        {
+          "scale": 1.25,
+          "cycle": 0,
+          "theme": "snow",
+          "primaryScaleFactor": 1.25,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1536,
+            "height": 826
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.25,
+            "viewDpr": 1.25,
+            "contentBounds": {
+              "x": 108,
+              "y": 58,
+              "width": 1320,
+              "height": 710
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 1320,
+              "height": 672
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.1625061035156,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.1625061035156,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 1320,
+            "captionClearancePx": 1000.8374938964844,
+            "titlebarBg": "rgb(247, 247, 248)"
+          },
+          "maximizedViewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 1536,
+            "height": 786
+          },
+          "unmaximizedViewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 1320,
+            "height": 672
+          },
+          "zoom125": {
+            "shellDpr": 1.25,
+            "viewDpr": 1.5625,
+            "viewZoomFactor": 1.25
+          }
+        },
+        {
+          "scale": 1.25,
+          "cycle": 1,
+          "theme": "dark",
+          "primaryScaleFactor": 1.25,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1536,
+            "height": 826
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.25,
+            "viewDpr": 1.25,
+            "contentBounds": {
+              "x": 24,
+              "y": 24,
+              "width": 960,
+              "height": 641
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 603
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.1625061035156,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.1625061035156,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.8374938964844,
+            "titlebarBg": "rgb(23, 23, 25)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        },
+        {
+          "scale": 1.25,
+          "cycle": 2,
+          "theme": "snow",
+          "primaryScaleFactor": 1.25,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1536,
+            "height": 826
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.25,
+            "viewDpr": 1.25,
+            "contentBounds": {
+              "x": 24,
+              "y": 24,
+              "width": 960,
+              "height": 641
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 603
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.1625061035156,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.1625061035156,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.8374938964844,
+            "titlebarBg": "rgb(247, 247, 248)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        },
+        {
+          "scale": 1.25,
+          "cycle": 3,
+          "theme": "dark",
+          "primaryScaleFactor": 1.25,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1536,
+            "height": 826
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 962,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.25,
+            "viewDpr": 1.25,
+            "contentBounds": {
+              "x": 24,
+              "y": 24,
+              "width": 960,
+              "height": 641
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 603
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.1625061035156,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.1625061035156,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.8374938964844,
+            "titlebarBg": "rgb(23, 23, 25)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        }
+      ]
+    },
+    {
+      "scale": 1.5,
+      "nativeZeroFlags": false,
+      "dpiArgs": [
+        "--high-dpi-support=1",
+        "--force-device-scale-factor=1.5"
+      ],
+      "savedWindowState": {
+        "x": 24,
+        "y": 24,
+        "width": 961,
+        "height": 641,
+        "maximized": false
+      },
+      "cycles": [
+        {
+          "scale": 1.5,
+          "cycle": 0,
+          "theme": "snow",
+          "primaryScaleFactor": 1.5,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 688
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.5,
+            "viewDpr": 1.5,
+            "contentBounds": {
+              "x": 91,
+              "y": 48,
+              "width": 1100,
+              "height": 591
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 1100,
+              "height": 553
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.21875,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.21875,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 1100,
+            "captionClearancePx": 780.78125,
+            "titlebarBg": "rgb(247, 247, 248)"
+          },
+          "maximizedViewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 1280,
+            "height": 649
+          },
+          "unmaximizedViewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 1100,
+            "height": 553
+          },
+          "zoom125": {
+            "shellDpr": 1.5,
+            "viewDpr": 1.875,
+            "viewZoomFactor": 1.25
+          }
+        },
+        {
+          "scale": 1.5,
+          "cycle": 1,
+          "theme": "dark",
+          "primaryScaleFactor": 1.5,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 688
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.5,
+            "viewDpr": 1.5,
+            "contentBounds": {
+              "x": 25,
+              "y": 24,
+              "width": 960,
+              "height": 641
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 603
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.21875,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.21875,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.78125,
+            "titlebarBg": "rgb(23, 23, 25)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        },
+        {
+          "scale": 1.5,
+          "cycle": 2,
+          "theme": "snow",
+          "primaryScaleFactor": 1.5,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 688
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.5,
+            "viewDpr": 1.5,
+            "contentBounds": {
+              "x": 25,
+              "y": 24,
+              "width": 960,
+              "height": 641
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 603
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.21875,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.21875,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.78125,
+            "titlebarBg": "rgb(247, 247, 248)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        },
+        {
+          "scale": 1.5,
+          "cycle": 3,
+          "theme": "dark",
+          "primaryScaleFactor": 1.5,
+          "primaryWorkArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 688
+          },
+          "targetBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "observedNormalBounds": {
+            "x": 24,
+            "y": 24,
+            "width": 961,
+            "height": 641
+          },
+          "driftFromTarget": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "normal": {
+            "shellDpr": 1.5,
+            "viewDpr": 1.5,
+            "contentBounds": {
+              "x": 25,
+              "y": 24,
+              "width": 960,
+              "height": 641
+            },
+            "viewBounds": {
+              "x": 0,
+              "y": 38,
+              "width": 960,
+              "height": 603
+            },
+            "menusRect": {
+              "left": 8,
+              "right": 319.21875,
+              "top": 6,
+              "bottom": 32,
+              "width": 311.21875,
+              "height": 26,
+              "scrollWidth": 311,
+              "clientWidth": 311
+            },
+            "innerWidth": 960,
+            "captionClearancePx": 640.78125,
+            "titlebarBg": "rgb(23, 23, 25)"
+          },
+          "maximizedViewBounds": null,
+          "unmaximizedViewBounds": null,
+          "zoom125": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "electron": "45.1.0",
+  "platform": "win32",
+  "arch": "x64",
+  "hwnd": "524650",
+  "win32Metrics": {
+    "smCmonitors": 1,
+    "virtualScreenWidth": 1920,
+    "virtualScreenHeight": 1080,
+    "systemDpi": 96,
+    "inputStructSize": 40
+  },
+  "applicationMenuLabels": [
+    "Open DeepTutor",
+    "Preferences",
+    "View",
+    "Core"
+  ],
+  "hasEditMenu": false,
+  "isMenuBarVisible": false,
+  "editors": [
+    {
+      "id": "single",
+      "kind": "input",
+      "typed": "alpha beta 1",
+      "typingUndoText": "",
+      "typingRedoText": "alpha beta 1",
+      "selectAll": {
+        "selectionStart": 0,
+        "selectionEnd": 12,
+        "selectedText": "alpha beta 1"
+      },
+      "copy": {
+        "clipboard": "alpha beta 1",
+        "text": "alpha beta 1"
+      },
+      "cut": {
+        "clipboard": "alpha beta 1",
+        "text": ""
+      },
+      "pasteText": "pasted input sentinel 101",
+      "undoPasteText": "",
+      "redoCtrlYText": "pasted input sentinel 101",
+      "secondUndoText": "",
+      "redoCtrlShiftZText": "pasted input sentinel 101"
+    },
+    {
+      "id": "composer",
+      "kind": "textarea",
+      "typed": "composer draft 2",
+      "typingUndoText": "",
+      "typingRedoText": "composer draft 2",
+      "selectAll": {
+        "selectionStart": 0,
+        "selectionEnd": 16,
+        "selectedText": "composer draft 2"
+      },
+      "copy": {
+        "clipboard": "composer draft 2",
+        "text": "composer draft 2"
+      },
+      "cut": {
+        "clipboard": "composer draft 2",
+        "text": ""
+      },
+      "pasteText": "pasted textarea sentinel 202",
+      "undoPasteText": "",
+      "redoCtrlYText": "pasted textarea sentinel 202",
+      "secondUndoText": "",
+      "redoCtrlShiftZText": "pasted textarea sentinel 202"
+    },
+    {
+      "id": "rich",
+      "kind": "contenteditable",
+      "typed": "rich block 3",
+      "typingUndoText": "",
+      "typingRedoText": "rich block 3",
+      "selectAll": {
+        "selectionStart": 0,
+        "selectionEnd": 12,
+        "selectedText": "rich block 3"
+      },
+      "copy": {
+        "clipboard": "rich block 3",
+        "text": "rich block 3"
+      },
+      "cut": {
+        "clipboard": "rich block 3",
+        "text": ""
+      },
+      "pasteText": "pasted rich sentinel 303",
+      "undoPasteText": "",
+      "redoCtrlYText": "pasted rich sentinel 303",
+      "secondUndoText": "",
+      "redoCtrlShiftZText": "pasted rich sentinel 303"
+    }
+  ],
+  "titlebarFocusPreservation": {
+    "shellActiveBefore": "BODY",
+    "shellActiveAfterMouseDown": "BODY",
+    "contentActiveAfterMouseDown": "composer",
+    "buttons": [
+      {
+        "menuId": "app",
+        "label": "Open DeepTutor",
+        "defaultPrevented": true,
+        "x": 74,
+        "y": 19
+      },
+      {
+        "menuId": "preferences",
+        "label": "Preferences",
+        "defaultPrevented": true,
+        "x": 185,
+        "y": 19
+      },
+      {
+        "menuId": "view",
+        "label": "View",
+        "defaultPrevented": true,
+        "x": 251,
+        "y": 19
+      },
+      {
+        "menuId": "core",
+        "label": "Core",
+        "defaultPrevented": true,
+        "x": 297,
+        "y": 19
+      }
+    ]
+  },
+  "viewZoomAccelerators": {
+    "initial": {
+      "contentZoomFactor": 1,
+      "contentDpr": 1,
+      "contentInnerWidth": 1360,
+      "shellZoomFactor": 1,
+      "shellDpr": 1,
+      "shellInnerWidth": 1360
+    },
+    "afterCtrlEquals": {
+      "contentZoomFactor": 1.1,
+      "contentDpr": 1.1,
+      "contentInnerWidth": 1236,
+      "shellZoomFactor": 1,
+      "shellDpr": 1,
+      "shellInnerWidth": 1360
+    },
+    "afterCtrlZero": {
+      "contentZoomFactor": 1,
+      "contentDpr": 1,
+      "contentInnerWidth": 1360,
+      "shellZoomFactor": 1,
+      "shellDpr": 1,
+      "shellInnerWidth": 1360
+    }
+  }
+}

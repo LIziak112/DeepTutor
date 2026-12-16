@@ -1,0 +1,392 @@
+{
+  "osMonitorProbe": {
+    "smCmonitors": 1,
+    "systemDpi": 96,
+    "electronDisplayCount": 1,
+    "topologyMode": "single-monitor-host-with-synthetic-mixed-dpi-topology"
+  },
+  "scenarios": [
+    {
+      "scenario": "unplug-normal",
+      "observed": {
+        "scenario": "unplug-normal",
+        "primaryDisplay": {
+          "scaleFactor": 1,
+          "workArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1040
+          }
+        },
+        "secondaryDisplay": {
+          "scaleFactor": 1.5,
+          "workArea": {
+            "x": 1920,
+            "y": 0,
+            "width": 1280,
+            "height": 680
+          }
+        },
+        "beforeUnplugBounds": {
+          "x": 1980,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredNormalBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "postRecoveryViewLayout": {
+          "contentBounds": {
+            "x": 1060,
+            "y": 36,
+            "width": 860,
+            "height": 580
+          },
+          "viewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 860,
+            "height": 542
+          }
+        }
+      },
+      "saved": {
+        "x": 1060,
+        "y": 36,
+        "width": 860,
+        "height": 580,
+        "maximized": false
+      },
+      "reopen": {
+        "scenario": "unplug-normal-reopen",
+        "reopenedNormalBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "isMaximized": false
+      }
+    },
+    {
+      "scenario": "unplug-minimized",
+      "observed": {
+        "scenario": "unplug-minimized",
+        "primaryDisplay": {
+          "scaleFactor": 1,
+          "workArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1040
+          }
+        },
+        "secondaryDisplay": {
+          "scaleFactor": 1.5,
+          "workArea": {
+            "x": 1920,
+            "y": 0,
+            "width": 1280,
+            "height": 680
+          }
+        },
+        "beforeUnplugBounds": {
+          "x": 1980,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredNormalBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "postRecoveryViewLayout": {
+          "contentBounds": {
+            "x": 1060,
+            "y": 36,
+            "width": 860,
+            "height": 580
+          },
+          "viewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 860,
+            "height": 542
+          }
+        }
+      },
+      "saved": {
+        "x": 1060,
+        "y": 36,
+        "width": 860,
+        "height": 580,
+        "maximized": false
+      },
+      "reopen": {
+        "scenario": "unplug-minimized-reopen",
+        "reopenedNormalBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "isMaximized": false
+      }
+    },
+    {
+      "scenario": "unplug-maximized",
+      "observed": {
+        "scenario": "unplug-maximized",
+        "primaryDisplay": {
+          "scaleFactor": 1,
+          "workArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1040
+          }
+        },
+        "secondaryDisplay": {
+          "scaleFactor": 1.5,
+          "workArea": {
+            "x": 1920,
+            "y": 0,
+            "width": 1280,
+            "height": 680
+          }
+        },
+        "beforeUnplugBounds": {
+          "x": 1980,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredBounds": {
+          "x": 1052,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredNormalBounds": {
+          "x": 1052,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "postRecoveryViewLayout": {
+          "contentBounds": {
+            "x": 1052,
+            "y": 36,
+            "width": 860,
+            "height": 580
+          },
+          "viewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 860,
+            "height": 542
+          }
+        }
+      },
+      "saved": {
+        "x": 1052,
+        "y": 36,
+        "width": 860,
+        "height": 580,
+        "maximized": false
+      },
+      "reopen": {
+        "scenario": "unplug-maximized-reopen",
+        "reopenedNormalBounds": {
+          "x": 1052,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "isMaximized": false
+      }
+    },
+    {
+      "scenario": "unplug-fullscreen",
+      "observed": {
+        "scenario": "unplug-fullscreen",
+        "primaryDisplay": {
+          "scaleFactor": 1,
+          "workArea": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1040
+          }
+        },
+        "secondaryDisplay": {
+          "scaleFactor": 1.5,
+          "workArea": {
+            "x": 1920,
+            "y": 0,
+            "width": 1280,
+            "height": 680
+          }
+        },
+        "beforeUnplugBounds": {
+          "x": 1980,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "recoveredNormalBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "postRecoveryViewLayout": {
+          "contentBounds": {
+            "x": 1052,
+            "y": 36,
+            "width": 876,
+            "height": 588
+          },
+          "viewBounds": {
+            "x": 0,
+            "y": 38,
+            "width": 876,
+            "height": 550
+          }
+        }
+      },
+      "saved": {
+        "x": 1060,
+        "y": 36,
+        "width": 860,
+        "height": 580,
+        "maximized": false
+      },
+      "reopen": {
+        "scenario": "unplug-fullscreen-reopen",
+        "reopenedNormalBounds": {
+          "x": 1060,
+          "y": 36,
+          "width": 860,
+          "height": 580
+        },
+        "isMaximized": false
+      }
+    },
+    {
+      "scenario": "compact-hidpi-unplug",
+      "observed": {
+        "scenario": "compact-hidpi-unplug",
+        "secondaryWorkArea": {
+          "x": 1920,
+          "y": 0,
+          "width": 760,
+          "height": 520
+        },
+        "secondaryScaleFactor": 1.5,
+        "onSecondaryCompact": {
+          "bounds": {
+            "x": 1920,
+            "y": 0,
+            "width": 760,
+            "height": 520
+          },
+          "minSize": [
+            760,
+            520
+          ]
+        },
+        "recoveredOnPrimary": {
+          "bounds": {
+            "x": 1100,
+            "y": 0,
+            "width": 820,
+            "height": 560
+          },
+          "normalBounds": {
+            "x": 1100,
+            "y": 0,
+            "width": 820,
+            "height": 560
+          },
+          "minSize": [
+            820,
+            560
+          ]
+        },
+        "recoveredNormalBounds": {
+          "x": 1100,
+          "y": 0,
+          "width": 820,
+          "height": 560
+        }
+      },
+      "saved": {
+        "x": 1100,
+        "y": 0,
+        "width": 820,
+        "height": 560,
+        "maximized": false
+      },
+      "reopen": {
+        "scenario": "compact-hidpi-unplug-reopen",
+        "reopenedNormalBounds": {
+          "x": 1100,
+          "y": 0,
+          "width": 820,
+          "height": 560
+        },
+        "isMaximized": false
+      }
+    }
+  ],
+  "offlineUnplugReopen": {
+    "scenario": "offline-unplug-reopen",
+    "recoveredNormalBounds": {
+      "x": 280,
+      "y": 73,
+      "width": 1360,
+      "height": 894
+    },
+    "realOsPrimary": {
+      "scaleFactor": 1,
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "workArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1032
+      }
+    }
+  }
+}

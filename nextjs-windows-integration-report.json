@@ -1,0 +1,667 @@
+{
+  "generatedAt": "2026-12-16T07:34:38.016Z",
+  "passes": [
+    {
+      "name": "100pct-light",
+      "dpiArgs": [],
+      "scale": 1,
+      "theme": "snow",
+      "primaryDisplay": {
+        "scaleFactor": 1,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "workArea": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1032
+        }
+      },
+      "win32Metrics": {
+        "virtualScreenHeight": 1080,
+        "virtualScreenWidth": 1920,
+        "systemDpi": 96,
+        "ready": true,
+        "smCmonitors": 1
+      },
+      "windowBounds": {
+        "x": 390,
+        "y": 146,
+        "width": 1140,
+        "height": 740
+      },
+      "contentBounds": {
+        "x": 390,
+        "y": 146,
+        "width": 1140,
+        "height": 740
+      },
+      "viewBounds": {
+        "x": 0,
+        "y": 38,
+        "width": 1140,
+        "height": 702
+      },
+      "applicationMenuLabels": [
+        "Open DeepTutor",
+        "Preferences",
+        "View",
+        "Core"
+      ],
+      "isMenuBarVisible": false,
+      "shellTelemetry": {
+        "dpr": 1,
+        "innerWidth": 1140,
+        "innerHeight": 740,
+        "theme": "light",
+        "palette": "snow",
+        "chromeBgVar": "#f7f7f8",
+        "menuLabels": [
+          "Open DeepTutor",
+          "Preferences",
+          "View",
+          "Core"
+        ]
+      },
+      "frameTelemetry": {
+        "pathname": "/chat",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) OpenDeepTutor/45.1.0 Chrome/156.0.8078.49 Electron/45.1.0 Safari/537.36 OpenDeepTutor/45.1.0 (Windows; x64)",
+        "desktopFrameAttr": "windows",
+        "htmlClasses": [
+          "__variable_8eaea4",
+          "__variable_ede5e5",
+          "__variable_ab11ce",
+          "theme-snow"
+        ],
+        "dpr": 1,
+        "innerWidth": 1140,
+        "innerHeight": 702,
+        "shellBg": "rgb(247, 247, 248)",
+        "sidebarBg": "rgba(0, 0, 0, 0)",
+        "mainBg": "rgb(255, 255, 255)",
+        "mainBorderRadius": "16px",
+        "sidebarRect": {
+          "x": 0,
+          "y": 0,
+          "width": 272,
+          "height": 702,
+          "top": 0,
+          "right": 272,
+          "bottom": 702,
+          "left": 0
+        },
+        "mainRect": {
+          "x": 272,
+          "y": 0,
+          "width": 868,
+          "height": 702,
+          "top": 0,
+          "right": 1140,
+          "bottom": 702,
+          "left": 272
+        }
+      },
+      "sidebarNavigation": {
+        "onSpace": {
+          "pathname": "/space",
+          "desktopFrameAttr": "windows",
+          "sameSidebarWrapperNode": true,
+          "sameSidebarAsideNode": true
+        },
+        "onCoWriter": null,
+        "backOnChat": {
+          "pathname": "/chat",
+          "desktopFrameAttr": "windows",
+          "sameSidebarWrapperNode": true,
+          "sameSidebarAsideNode": true
+        }
+      },
+      "composerShortcuts": {
+        "typed": "deeptutor windows chat 2902",
+        "selectAll": {
+          "selectionStart": 0,
+          "selectionEnd": 27,
+          "selectedText": "deeptutor windows chat 2902"
+        },
+        "copy": {
+          "clipboard": "deeptutor windows chat 2902",
+          "value": "deeptutor windows chat 2902"
+        },
+        "cut": {
+          "clipboard": "deeptutor windows chat 2902",
+          "value": ""
+        },
+        "paste": "pasted into nextjs chat composer",
+        "undo": "",
+        "redoCtrlY": "pasted into nextjs chat composer",
+        "redoCtrlShiftZ": "pasted into nextjs chat composer"
+      },
+      "capturedScreenshots": {
+        "chat": "CopyFromScreen(DWMWA_EXTENDED_FRAME_BOUNDS)|1142x741|fits=True|topColors=25|bodyColors=33",
+        "space": "CopyFromScreen(DWMWA_EXTENDED_FRAME_BOUNDS)|1142x741|fits=True|topColors=25|bodyColors=36"
+      }
+    },
+    {
+      "name": "100pct-dark",
+      "dpiArgs": [],
+      "scale": 1,
+      "theme": "dark",
+      "primaryDisplay": {
+        "scaleFactor": 1,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "workArea": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1032
+        }
+      },
+      "win32Metrics": {
+        "virtualScreenHeight": 1080,
+        "virtualScreenWidth": 1920,
+        "systemDpi": 96,
+        "ready": true,
+        "smCmonitors": 1
+      },
+      "windowBounds": {
+        "x": 390,
+        "y": 146,
+        "width": 1140,
+        "height": 740
+      },
+      "contentBounds": {
+        "x": 390,
+        "y": 146,
+        "width": 1140,
+        "height": 740
+      },
+      "viewBounds": {
+        "x": 0,
+        "y": 38,
+        "width": 1140,
+        "height": 702
+      },
+      "applicationMenuLabels": [
+        "Open DeepTutor",
+        "Preferences",
+        "View",
+        "Core"
+      ],
+      "isMenuBarVisible": false,
+      "shellTelemetry": {
+        "dpr": 1,
+        "innerWidth": 1140,
+        "innerHeight": 740,
+        "theme": "dark",
+        "palette": "dark",
+        "chromeBgVar": "#171719",
+        "menuLabels": [
+          "Open DeepTutor",
+          "Preferences",
+          "View",
+          "Core"
+        ]
+      },
+      "frameTelemetry": {
+        "pathname": "/chat",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) OpenDeepTutor/45.1.0 Chrome/156.0.8078.49 Electron/45.1.0 Safari/537.36 OpenDeepTutor/45.1.0 (Windows; x64)",
+        "desktopFrameAttr": "windows",
+        "htmlClasses": [
+          "__variable_8eaea4",
+          "__variable_ede5e5",
+          "__variable_ab11ce",
+          "dark"
+        ],
+        "dpr": 1,
+        "innerWidth": 1140,
+        "innerHeight": 702,
+        "shellBg": "rgb(23, 23, 25)",
+        "sidebarBg": "rgba(0, 0, 0, 0)",
+        "mainBg": "rgb(26, 25, 24)",
+        "mainBorderRadius": "16px",
+        "sidebarRect": {
+          "x": 0,
+          "y": 0,
+          "width": 272,
+          "height": 702,
+          "top": 0,
+          "right": 272,
+          "bottom": 702,
+          "left": 0
+        },
+        "mainRect": {
+          "x": 272,
+          "y": 0,
+          "width": 868,
+          "height": 702,
+          "top": 0,
+          "right": 1140,
+          "bottom": 702,
+          "left": 272
+        }
+      },
+      "sidebarNavigation": null,
+      "composerShortcuts": null,
+      "capturedScreenshots": {
+        "chat": "CopyFromScreen(DWMWA_EXTENDED_FRAME_BOUNDS)|1142x741|fits=True|topColors=25|bodyColors=33"
+      }
+    },
+    {
+      "name": "125pct-light",
+      "dpiArgs": [
+        "--high-dpi-support=1",
+        "--force-device-scale-factor=1.25"
+      ],
+      "scale": 1.25,
+      "theme": "snow",
+      "primaryDisplay": {
+        "scaleFactor": 1.25,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1228,
+          "height": 691
+        },
+        "workArea": {
+          "x": 0,
+          "y": 0,
+          "width": 1536,
+          "height": 826
+        }
+      },
+      "win32Metrics": {
+        "virtualScreenHeight": 1080,
+        "virtualScreenWidth": 1920,
+        "systemDpi": 96,
+        "ready": true,
+        "smCmonitors": 1
+      },
+      "windowBounds": {
+        "x": 198,
+        "y": 43,
+        "width": 1142,
+        "height": 742
+      },
+      "contentBounds": {
+        "x": 198,
+        "y": 43,
+        "width": 1141,
+        "height": 741
+      },
+      "viewBounds": {
+        "x": 0,
+        "y": 38,
+        "width": 1141,
+        "height": 703
+      },
+      "applicationMenuLabels": [
+        "Open DeepTutor",
+        "Preferences",
+        "View",
+        "Core"
+      ],
+      "isMenuBarVisible": false,
+      "shellTelemetry": {
+        "dpr": 1.25,
+        "innerWidth": 1142,
+        "innerHeight": 742,
+        "theme": "light",
+        "palette": "snow",
+        "chromeBgVar": "#f7f7f8",
+        "menuLabels": [
+          "Open DeepTutor",
+          "Preferences",
+          "View",
+          "Core"
+        ]
+      },
+      "frameTelemetry": {
+        "pathname": "/chat",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) OpenDeepTutor/45.1.0 Chrome/156.0.8078.49 Electron/45.1.0 Safari/537.36 OpenDeepTutor/45.1.0 (Windows; x64)",
+        "desktopFrameAttr": "windows",
+        "htmlClasses": [
+          "__variable_8eaea4",
+          "__variable_ede5e5",
+          "__variable_ab11ce",
+          "theme-snow"
+        ],
+        "dpr": 1.25,
+        "innerWidth": 1142,
+        "innerHeight": 703,
+        "shellBg": "rgb(247, 247, 248)",
+        "sidebarBg": "rgba(0, 0, 0, 0)",
+        "mainBg": "rgb(255, 255, 255)",
+        "mainBorderRadius": "16px",
+        "sidebarRect": {
+          "x": 0,
+          "y": 0,
+          "width": 272,
+          "height": 703.2000122070312,
+          "top": 0,
+          "right": 272,
+          "bottom": 703.2000122070312,
+          "left": 0
+        },
+        "mainRect": {
+          "x": 272,
+          "y": 0,
+          "width": 869.6000366210938,
+          "height": 703.2000122070312,
+          "top": 0,
+          "right": 1141.6000366210938,
+          "bottom": 703.2000122070312,
+          "left": 272
+        }
+      },
+      "sidebarNavigation": null,
+      "composerShortcuts": null,
+      "capturedScreenshots": {
+        "chat": "CopyFromScreen(DWMWA_EXTENDED_FRAME_BOUNDS)|1430x928|fits=True|topColors=25|bodyColors=27"
+      }
+    },
+    {
+      "name": "150pct-light",
+      "dpiArgs": [
+        "--high-dpi-support=1",
+        "--force-device-scale-factor=1.5"
+      ],
+      "scale": 1.5,
+      "theme": "snow",
+      "primaryDisplay": {
+        "scaleFactor": 1.5,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 853,
+          "height": 480
+        },
+        "workArea": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 688
+        }
+      },
+      "win32Metrics": {
+        "virtualScreenHeight": 1080,
+        "virtualScreenWidth": 1920,
+        "systemDpi": 96,
+        "ready": true,
+        "smCmonitors": 1
+      },
+      "windowBounds": {
+        "x": 70,
+        "y": 4,
+        "width": 1141,
+        "height": 681
+      },
+      "contentBounds": {
+        "x": 71,
+        "y": 4,
+        "width": 1140,
+        "height": 680
+      },
+      "viewBounds": {
+        "x": 0,
+        "y": 38,
+        "width": 1140,
+        "height": 642
+      },
+      "applicationMenuLabels": [
+        "Open DeepTutor",
+        "Preferences",
+        "View",
+        "Core"
+      ],
+      "isMenuBarVisible": false,
+      "shellTelemetry": {
+        "dpr": 1.5,
+        "innerWidth": 1140,
+        "innerHeight": 680,
+        "theme": "light",
+        "palette": "snow",
+        "chromeBgVar": "#f7f7f8",
+        "menuLabels": [
+          "Open DeepTutor",
+          "Preferences",
+          "View",
+          "Core"
+        ]
+      },
+      "frameTelemetry": {
+        "pathname": "/chat",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) OpenDeepTutor/45.1.0 Chrome/156.0.8078.49 Electron/45.1.0 Safari/537.36 OpenDeepTutor/45.1.0 (Windows; x64)",
+        "desktopFrameAttr": "windows",
+        "htmlClasses": [
+          "__variable_8eaea4",
+          "__variable_ede5e5",
+          "__variable_ab11ce",
+          "theme-snow"
+        ],
+        "dpr": 1.5,
+        "innerWidth": 1140,
+        "innerHeight": 642,
+        "shellBg": "rgb(247, 247, 248)",
+        "sidebarBg": "rgba(0, 0, 0, 0)",
+        "mainBg": "rgb(255, 255, 255)",
+        "mainBorderRadius": "16px",
+        "sidebarRect": {
+          "x": 0,
+          "y": 0,
+          "width": 272,
+          "height": 642,
+          "top": 0,
+          "right": 272,
+          "bottom": 642,
+          "left": 0
+        },
+        "mainRect": {
+          "x": 272,
+          "y": 0,
+          "width": 868,
+          "height": 642,
+          "top": 0,
+          "right": 1140,
+          "bottom": 642,
+          "left": 272
+        }
+      },
+      "sidebarNavigation": {
+        "onSpace": {
+          "pathname": "/space",
+          "desktopFrameAttr": "windows",
+          "sameSidebarWrapperNode": true,
+          "sameSidebarAsideNode": true
+        },
+        "onCoWriter": null,
+        "backOnChat": {
+          "pathname": "/chat",
+          "desktopFrameAttr": "windows",
+          "sameSidebarWrapperNode": true,
+          "sameSidebarAsideNode": true
+        }
+      },
+      "composerShortcuts": null,
+      "capturedScreenshots": {
+        "chat": "CopyFromScreen(DWMWA_EXTENDED_FRAME_BOUNDS)|1718x1024|fits=True|topColors=26|bodyColors=13"
+      }
+    },
+    {
+      "name": "150pct-dark",
+      "dpiArgs": [
+        "--high-dpi-support=1",
+        "--force-device-scale-factor=1.5"
+      ],
+      "scale": 1.5,
+      "theme": "dark",
+      "primaryDisplay": {
+        "scaleFactor": 1.5,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 853,
+          "height": 480
+        },
+        "workArea": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 688
+        }
+      },
+      "win32Metrics": {
+        "virtualScreenHeight": 1080,
+        "virtualScreenWidth": 1920,
+        "systemDpi": 96,
+        "ready": true,
+        "smCmonitors": 1
+      },
+      "windowBounds": {
+        "x": 70,
+        "y": 4,
+        "width": 1141,
+        "height": 681
+      },
+      "contentBounds": {
+        "x": 71,
+        "y": 4,
+        "width": 1140,
+        "height": 680
+      },
+      "viewBounds": {
+        "x": 0,
+        "y": 38,
+        "width": 1140,
+        "height": 642
+      },
+      "applicationMenuLabels": [
+        "Open DeepTutor",
+        "Preferences",
+        "View",
+        "Core"
+      ],
+      "isMenuBarVisible": false,
+      "shellTelemetry": {
+        "dpr": 1.5,
+        "innerWidth": 1140,
+        "innerHeight": 680,
+        "theme": "dark",
+        "palette": "dark",
+        "chromeBgVar": "#171719",
+        "menuLabels": [
+          "Open DeepTutor",
+          "Preferences",
+          "View",
+          "Core"
+        ]
+      },
+      "frameTelemetry": {
+        "pathname": "/chat",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) OpenDeepTutor/45.1.0 Chrome/156.0.8078.49 Electron/45.1.0 Safari/537.36 OpenDeepTutor/45.1.0 (Windows; x64)",
+        "desktopFrameAttr": "windows",
+        "htmlClasses": [
+          "__variable_8eaea4",
+          "__variable_ede5e5",
+          "__variable_ab11ce",
+          "dark"
+        ],
+        "dpr": 1.5,
+        "innerWidth": 1140,
+        "innerHeight": 642,
+        "shellBg": "rgb(23, 23, 25)",
+        "sidebarBg": "rgba(0, 0, 0, 0)",
+        "mainBg": "rgb(26, 25, 24)",
+        "mainBorderRadius": "16px",
+        "sidebarRect": {
+          "x": 0,
+          "y": 0,
+          "width": 272,
+          "height": 642,
+          "top": 0,
+          "right": 272,
+          "bottom": 642,
+          "left": 0
+        },
+        "mainRect": {
+          "x": 272,
+          "y": 0,
+          "width": 868,
+          "height": 642,
+          "top": 0,
+          "right": 1140,
+          "bottom": 642,
+          "left": 272
+        }
+      },
+      "sidebarNavigation": null,
+      "composerShortcuts": null,
+      "capturedScreenshots": {
+        "chat": "CopyFromScreen(DWMWA_EXTENDED_FRAME_BOUNDS)|1718x1024|fits=True|topColors=26|bodyColors=14"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "win-100pct-light-chat.png",
+      "bytes": 77660
+    },
+    {
+      "file": "win-100pct-dark-chat.png",
+      "bytes": 80521
+    },
+    {
+      "file": "win-100pct-light-space.png",
+      "bytes": 83450
+    },
+    {
+      "file": "win-125pct-light-chat.png",
+      "bytes": 107126
+    },
+    {
+      "file": "win-150pct-light-chat.png",
+      "bytes": 131224
+    },
+    {
+      "file": "win-150pct-dark-chat.png",
+      "bytes": 129255
+    }
+  ],
+  "apiHits": {
+    "/api/auth/status": 5,
+    "/api/settings/ui": 5,
+    "/api/settings/display": 5,
+    "/api/settings/workspace/registrations": 17,
+    "/api/sessions": 7,
+    "/api/reading/workspaces/index": 5,
+    "/api/mastery-paths/topics/index": 5,
+    "/api/capabilities/registered": 5,
+    "/api/modules": 5,
+    "/api/settings": 10,
+    "/api/space/mcp/servers": 7,
+    "/api/partners": 5,
+    "/api/partner-groups": 5,
+    "/api/dashboard/suggestions": 7,
+    "/api/settings/workspace/resources": 7,
+    "/api/settings/llm-options": 9,
+    "/api/settings/chat-attachments": 7,
+    "/api/knowledge-bases/list": 15,
+    "/api/tools": 13,
+    "/api/subagents/settings": 5,
+    "/api/task-board": 11,
+    "/api/settings/page-customization": 7,
+    "/api/calendar/events": 5,
+    "/api/task-board/events": 7,
+    "/api/calendar/stream": 5,
+    "/api/notebooks": 2,
+    "/api/question-notebook/entries": 2
+  }
+}
